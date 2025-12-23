@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Travel Website</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap 5.3 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+<header class="top-nav navbar navbar-expand-lg">
+  <div class="nav-container container">
+
+    <div class="logo navbar-brand">
+      <span class="logo-light">Travel</span>
+      <span class="logo-bold"> Logo</span>
+    </div>
+
+    <button class="navbar-toggler" type="button"
+      data-bs-toggle="collapse" data-bs-target="#mainMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mainMenu">
+
+      <ul class="nav-menu navbar-nav mx-auto">
+        <li><a href="#" class="active">Home</a></li>
+        <li><a href="#">About us</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Explore</a></li>
+        <li><a href="#">Experience</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <div class="lang-toggle">
+          <a href="#" class="lang hindi">हिंदी</a>
+          <a href="#" class="lang en active">En</a>
+        </div>
+
+        <a href="/login" class="login-pill">
+          <img src="./images/log-in.svg">
+          <span>Login</span>
+        </a>
+      </div>
+
+    </div>
+  </div>
+</header>
+
+
+
+
+  <!-- ================= HERO CAROUSEL ================= -->
+  <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000">
+    <div class="carousel-inner">
+
+      <!-- SLIDE 1 -->
+      <div class="carousel-item active hero-slide" style="background-image:url('./images/slide1.jpg')">
+
+        <div class="hero-overlay container">
+          <div class="row align-items-center">
+
+            <!-- LEFT CONTENT (YOUR EXISTING CODE – UNCHANGED) -->
+            <div class="col-lg-6">
+              <div class="hero-content">
+                <h1>Where Every Journey<br>Becomes a Story</h1>
+                <p>Curated journeys crafted with comfort & culture.</p>
+
+                <a href="#" class="explore-btn">
+                  <span class="text">Explore Now</span>
+                  <span class="icon">
+                    <svg class="arrow-icon" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <path d="M7 17L17 7M17 7H7M17 7V17" stroke="white" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                    </svg>
+                  </span>
+                </a>
+              </div>
+            </div>
+
+            <!-- RIGHT SEARCH CARD -->
+            <div class="col-lg-6 d-flex justify-content-end">
+              <div class="search-card">
+
+                <div class="search-tabs">
+                  <a href="#" class="tab active">
+                    <?xml version="1.0" encoding="utf-8"?>
+                    <!-- License: PD. Made by CFPB: https://github.com/cfpb/design-system -->
+                    <svg class="tab-icon" fill="#000000" width="800px" height="800px" viewBox="-2.5 0 19 19"
+                      xmlns="http://www.w3.org/2000/svg" class="cf-icon-svg">
+                      <path
+                        d="M12.382 5.304 10.096 7.59l.006.02L11.838 14a.908.908 0 0 1-.211.794l-.573.573a.339.339 0 0 1-.566-.08l-2.348-4.25-.745-.746-1.97 1.97a3.311 3.311 0 0 1-.75.504l.44 1.447a.875.875 0 0 1-.199.79l-.175.176a.477.477 0 0 1-.672 0l-1.04-1.039-.018-.02-.788-.786-.02-.02-1.038-1.039a.477.477 0 0 1 0-.672l.176-.176a.875.875 0 0 1 .79-.197l1.447.438a3.322 3.322 0 0 1 .504-.75l1.97-1.97-.746-.744-4.25-2.348a.339.339 0 0 1-.08-.566l.573-.573a.909.909 0 0 1 .794-.211l6.39 1.736.02.006 2.286-2.286c.37-.372 1.621-1.02 1.993-.65.37.372-.279 1.622-.65 1.993z" />
+                    </svg>
+                    Flights
+                  </a>
+
+                  <a href="#" class="tab">
+                    <?xml version="1.0" encoding="utf-8"?>
+                    <!-- License: CC Attribution. Made by Saeedworks: https://dribbble.com/saeedworks -->
+                    <?xml version="1.0" encoding="utf-8"?>
+                    <!-- License: PD. Made by stephenhutchings: https://github.com/stephenhutchings/microns -->
+                    <svg class="tab-icon" fill="#000000" width="800px" height="800px" viewBox="0 -32 576 576"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <title>web</title>
+                      <path
+                        d="M288 32Q350 32 402 63 453 93 483 145 512 196 512 256 512 318 482 370 451 421 400 451 348 480 288 480 226 480 175 450 123 419 94 368 64 316 64 256 64 194 95 143 125 91 177 62 228 32 288 32ZM272 83Q235 95 218 151 245 158 272 160L272 83ZM304 160Q331 158 358 151 341 95 304 83L304 160ZM367 98Q380 118 387 141 403 133 411 128 392 111 367 98ZM189 141Q197 117 209 98 185 110 166 129L189 141ZM463 240Q460 193 432 153 412 166 396 172 403 205 404 240L463 240ZM180 172Q165 166 145 153 118 191 113 240L172 240Q173 205 180 172ZM272 192Q238 189 210 182 205 208 204 240L272 240 272 192ZM372 240Q371 208 366 182 338 189 304 192L304 240 372 240ZM113 272Q118 321 145 359 159 349 180 340 173 307 172 272L113 272ZM204 272Q205 304 210 330 238 323 272 320L272 272 204 272ZM304 320Q338 323 366 330 371 304 372 272L304 272 304 320ZM396 340Q411 346 431 359 458 321 463 272L404 272Q403 307 396 340ZM304 429Q341 417 358 361 331 354 304 352L304 429ZM272 352Q245 354 218 361 235 417 272 429L272 352ZM189 371Q176 376 166 383 185 401 208 413 195 391 189 371ZM387 371Q380 394 367 413 390 403 410 383L387 371Z" />
+                    </svg>
+                    Tours
+                  </a>
+
+                  <a href="#" class="tab">
+                    <?xml version="1.0" encoding="utf-8"?>
+                    <!-- License: MIT. Made by Neuicons: https://github.com/neuicons/neu -->
+                    <svg class="tab-icon" fill="#000000" width="800px" height="800px" viewBox="0 0 24 24"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M2,7V21a1,1,0,0,0,1,1H13V6H3A1,1,0,0,0,2,7ZM5,9h5v2H5Zm0,4h5v2H5Zm0,4h5v2H5ZM22,3V21a1,1,0,0,1-1,1H15V4H10V3a1,1,0,0,1,1-1H21A1,1,0,0,1,22,3Z" />
+                    </svg>
+                    Hotels
+                  </a>
+                </div>
+
+
+                <div class="trip-type">
+                  <span class="active">One Way</span>
+                  <span>Round Trip</span>
+                  <span>Multi City</span>
+                  <span>Direct Flight</span>
+                </div>
+
+                <div class="search-grid">
+                  <div class="input-box">
+                    <label>From</label>
+                    <div class="value">New Delhi</div>
+                    <small>DEL, Indira Gandhi International Airport</small>
+                  </div>
+
+                  <div class="input-box">
+                    <label>To</label>
+                    <div class="value">London</div>
+                    <small>LCY, London City Airport</small>
+                  </div>
+
+                  <div class="input-box">
+                    <label>Journey Date</label>
+                    <div class="value">05-12-2024</div>
+                    <small>Thursday</small>
+                  </div>
+
+                  <div class="input-box">
+                    <label>Return Date</label>
+                    <div class="value">05-01-2025</div>
+                    <small>Friday</small>
+                  </div>
+
+                  <div class="input-box">
+                    <label>Passenger, Class</label>
+                    <div class="value">0 Passenger</div>
+                    <small>Business</small>
+                  </div>
+
+                  <button class="search-btn">Search</button>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+    
+
+    </div>
+  </div>
+  </div>
+
+  </div>
+  </div>
+
+
+  <!-- Trending Destinations start -->
+  <section class="trending-section">
+    <div class="container">
+
+      <div class="section-head">
+        <h3>Trending Destinations</h3>
+        <a href="#" class="view-all-btn">
+          View All
+          <span class="icon">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M7 17L17 7M17 7H7M17 7V17" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </span>
+        </a>
+
+      </div>
+
+      <div class="trending-grid">
+
+        <!-- LEFT GRID -->
+        <div class="left-grid">
+
+          <div class="trend-card small">
+            <img src="./images/desitniations01.jpg" alt="">
+            <span>Cruises</span>
+          </div>
+
+          <div class="trend-card wide">
+            <img src="./images/desitniations02.png" alt="">
+            <span>Beach Tours</span>
+          </div>
+
+          <div class="trend-card small">
+            <img src="./images/desitniations04.png" alt="">
+            <span>Museum Tour</span>
+          </div>
+
+          <div class="trend-card small">
+            <img src="./images/desitniations05.png" alt="">
+            <span>Food</span>
+          </div>
+
+          <div class="trend-card small">
+            <img src="./images/desitniations06.png" alt="">
+            <span>Hiking</span>
+          </div>
+
+        </div>
+
+        <!-- RIGHT BIG CARD -->
+        <div class="trend-card big">
+          <img src="./images/desitniations03.png" alt="">
+          <span>City Tours</span>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- Trending Destinations end -->
+
+  <!-- Group Sections start -->
+  <section class="group-tours-section">
+    <div class="container">
+
+      <div class="section-head">
+        <h3>OUR GROUP TOURS</h3>
+        <a href="#" class="view-all-btn">
+          View All Tours
+          <span class="icon">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M7 17L17 7M17 7H7M17 7V17" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </span>
+        </a>
+      </div>
+
+      <div id="groupTourCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+
+        <div class="carousel-inner">
+
+          <!-- SLIDE 1 -->
+          <div class="carousel-item active">
+            <div class="row g-4">
+
+              <div class="col-md-3">
+                <div class="tour-card">
+                  <div class="img-wrap">
+                    <img src="./images/group1.png">
+                    <span class="best-selling-badge">BEST SELLING</span>
+                  </div>
+                  <div class="tour-body">
+
+                    <h6 class="tour-title">
+                      Georgia and Armenia: Explore 7 Nights of Adventure
+                    </h6>
+
+                    <div class="tour-meta">
+                      <span class="night">7 Nights</span>
+                      <span class="rating">★★★★★</span>
+                    </div>
+
+                    <!-- ICON ROW -->
+                    <div class="tour-icons">
+                      <img src="./images/icon-flight.svg">
+                      <img src="./images/icon-hotel.svg">
+                      <img src="./images/icon-ship.svg">
+                    </div>
+
+                    <!-- HIGHLIGHTS -->
+                    <div class="tour-highlight">
+                      <strong>Tours Highlights</strong>
+
+                      <ul>
+                        <li>Munnar Beach</li>
+                        <li>Varkala Beach</li>
+                        <li>Periyar National Park</li>
+                        <li>Lighthouse Beach</li>
+                      </ul>
+                    </div>
+
+                    <!-- PRICE -->
+                    <div class="tour-price">
+                      <del>₹ 1,30,014</del>
+                      <span class="price">₹ 1,10,784</span>
+                    </div>
+
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-3">
+                <div class="tour-card">
+                  <div class="img-wrap">
+                    <img src="./images/group2.png">
+                    <span class="best-selling-badge">BEST SELLING</span>
+                  </div>
+                  <div class="tour-body">
+
+                    <h6 class="tour-title">
+                      Georgia and Armenia: Explore 7 Nights of Adventure
+                    </h6>
+
+                    <div class="tour-meta">
+                      <span class="night">7 Nights</span>
+                      <span class="rating">★★★★★</span>
+                    </div>
+
+                    <!-- ICON ROW -->
+                    <div class="tour-icons">
+                      <img src="./images/icon-flight.svg">
+                      <img src="./images/icon-hotel.svg">
+                      <img src="./images/icon-ship.svg">
+                    </div>
+
+                    <!-- HIGHLIGHTS -->
+                    <div class="tour-highlight">
+                      <strong>Tours Highlights</strong>
+
+                      <ul>
+                        <li>Munnar Beach</li>
+                        <li>Varkala Beach</li>
+                        <li>Periyar National Park</li>
+                        <li>Lighthouse Beach</li>
+                      </ul>
+                    </div>
+
+                    <!-- PRICE -->
+                    <div class="tour-price">
+                      <del>₹ 1,30,014</del>
+                      <span class="price">₹ 1,10,784</span>
+                    </div>
+
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-3">
+                <div class="tour-card">
+                  <div class="img-wrap">
+                    <img src="./images/group3.png">
+                    <span class="best-selling-badge">BEST SELLING</span>
+                  </div>
+                  <div class="tour-body">
+
+                    <h6 class="tour-title">
+                      Georgia and Armenia: Explore 7 Nights of Adventure
+                    </h6>
+
+                    <div class="tour-meta">
+                      <span class="night">7 Nights</span>
+                      <span class="rating">★★★★★</span>
+                    </div>
+
+                    <!-- ICON ROW -->
+                    <div class="tour-icons">
+                      <img src="./images/icon-flight.svg">
+                      <img src="./images/icon-hotel.svg">
+                      <img src="./images/icon-ship.svg">
+                    </div>
+
+                    <!-- HIGHLIGHTS -->
+                    <div class="tour-highlight">
+                      <strong>Tours Highlights</strong>
+
+                      <ul>
+                        <li>Munnar Beach</li>
+                        <li>Varkala Beach</li>
+                        <li>Periyar National Park</li>
+                        <li>Lighthouse Beach</li>
+                      </ul>
+                    </div>
+
+                    <!-- PRICE -->
+                    <div class="tour-price">
+                      <del>₹ 1,30,014</del>
+                      <span class="price">₹ 1,10,784</span>
+                    </div>
+
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-3">
+                <div class="tour-card">
+                  <div class="img-wrap">
+                    <img src="./images/group4.png">
+                    <span class="best-selling-badge">BEST SELLING</span>
+                  </div>
+                  <div class="tour-body">
+
+                    <h6 class="tour-title">
+                      Georgia and Armenia: Explore 7 Nights of Adventure
+                    </h6>
+
+                    <div class="tour-meta">
+                      <span class="night">7 Nights</span>
+                      <span class="rating">★★★★★</span>
+                    </div>
+
+                    <!-- ICON ROW -->
+                    <div class="tour-icons">
+                      <img src="./images/icon-flight.svg">
+                      <img src="./images/icon-hotel.svg">
+                      <img src="./images/icon-ship.svg">
+                    </div>
+
+                    <!-- HIGHLIGHTS -->
+                    <div class="tour-highlight">
+                      <strong>Tours Highlights</strong>
+
+                      <ul>
+                        <li>Munnar Beach</li>
+                        <li>Varkala Beach</li>
+                        <li>Periyar National Park</li>
+                        <li>Lighthouse Beach</li>
+                      </ul>
+                    </div>
+
+                    <!-- PRICE -->
+                    <div class="tour-price">
+                      <del>₹ 1,30,014</del>
+                      <span class="price">₹ 1,10,784</span>
+                    </div>
+
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- SLIDE 2 (duplicate for demo, change content/images) -->
+          <div class="carousel-item">
+            <div class="row g-4">
+
+              <div class="col-md-3">
+                <div class="tour-card">
+                  <div class="img-wrap">
+                    <img src="./images/group1.png">
+                    <span class="best-selling-badge">BEST SELLING</span>
+                  </div>
+                  <div class="tour-body">
+
+                    <h6 class="tour-title">
+                      Georgia and Armenia: Explore 7 Nights of Adventure
+                    </h6>
+
+                    <div class="tour-meta">
+                      <span class="night">7 Nights</span>
+                      <span class="rating">★★★★★</span>
+                    </div>
+
+                    <!-- ICON ROW -->
+                    <div class="tour-icons">
+                      <img src="./images/icon-flight.svg">
+                      <img src="./images/icon-hotel.svg">
+                      <img src="./images/icon-ship.svg">
+                    </div>
+
+                    <!-- HIGHLIGHTS -->
+                    <div class="tour-highlight">
+                      <strong>Tours Highlights</strong>
+
+                      <ul>
+                        <li>Munnar Beach</li>
+                        <li>Varkala Beach</li>
+                        <li>Periyar National Park</li>
+                        <li>Lighthouse Beach</li>
+                      </ul>
+                    </div>
+
+                    <!-- PRICE -->
+                    <div class="tour-price">
+                      <del>₹ 1,30,014</del>
+                      <span class="price">₹ 1,10,784</span>
+                    </div>
+
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-3">
+                <div class="tour-card">
+                  <div class="img-wrap">
+                    <img src="./images/group2.png">
+                    <span class="best-selling-badge">BEST SELLING</span>
+                  </div>
+                  <div class="tour-body">
+
+                    <h6 class="tour-title">
+                      Georgia and Armenia: Explore 7 Nights of Adventure
+                    </h6>
+
+                    <div class="tour-meta">
+                      <span class="night">7 Nights</span>
+                      <span class="rating">★★★★★</span>
+                    </div>
+
+                    <!-- ICON ROW -->
+                    <div class="tour-icons">
+                      <img src="./images/icon-flight.svg">
+                      <img src="./images/icon-hotel.svg">
+                      <img src="./images/icon-ship.svg">
+                    </div>
+
+                    <!-- HIGHLIGHTS -->
+                    <div class="tour-highlight">
+                      <strong>Tours Highlights</strong>
+
+                      <ul>
+                        <li>Munnar Beach</li>
+                        <li>Varkala Beach</li>
+                        <li>Periyar National Park</li>
+                        <li>Lighthouse Beach</li>
+                      </ul>
+                    </div>
+
+                    <!-- PRICE -->
+                    <div class="tour-price">
+                      <del>₹ 1,30,014</del>
+                      <span class="price">₹ 1,10,784</span>
+                    </div>
+
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-3">
+                <div class="tour-card">
+
+                  <!-- IMAGE -->
+                  <div class="img-wrap">
+                    <img src="./images/group3.png" alt="tour">
+                    <span class="best-selling-badge">BEST SELLING</span>
+                  </div>
+
+                  <!-- CONTENT -->
+                  <div class="tour-body">
+
+                    <h6 class="tour-title">
+                      Georgia and Armenia: Explore 7 Nights of Adventure
+                    </h6>
+
+                    <div class="tour-meta">
+                      <span class="night">7 Nights</span>
+                      <span class="rating">★★★★★</span>
+                    </div>
+
+                    <!-- ICON ROW -->
+                    <div class="tour-icons">
+                      <img src="./images/icon-flight.svg">
+                      <img src="./images/icon-hotel.svg">
+                      <img src="./images/icon-ship.svg">
+                    </div>
+
+                    <!-- HIGHLIGHTS -->
+                    <div class="tour-highlight">
+                      <strong>Tours Highlights</strong>
+
+                      <ul>
+                        <li>Munnar Beach</li>
+                        <li>Varkala Beach</li>
+                        <li>Periyar National Park</li>
+                        <li>Lighthouse Beach</li>
+                      </ul>
+                    </div>
+
+                    <!-- PRICE -->
+                    <div class="tour-price">
+                      <del>₹ 1,30,014</del>
+                      <span class="price">₹ 1,10,784</span>
+                    </div>
+
+                  </div>
+
+                </div>
+              </div>
+
+              <div class="col-md-3">
+                <div class="tour-card">
+                  <div class="img-wrap">
+                    <img src="./images/group4.png">
+                    <span class="best-selling-badge">BEST SELLING</span>
+                  </div>
+                  <div class="tour-body">
+
+                    <h6 class="tour-title">
+                      Georgia and Armenia: Explore 7 Nights of Adventure
+                    </h6>
+
+                    <div class="tour-meta">
+                      <span class="night">7 Nights</span>
+                      <span class="rating">★★★★★</span>
+                    </div>
+
+                    <!-- ICON ROW -->
+                    <div class="tour-icons">
+                      <img src="./images/icon-flight.svg">
+                      <img src="./images/icon-hotel.svg">
+                      <img src="./images/icon-ship.svg">
+                    </div>
+
+                    <!-- HIGHLIGHTS -->
+                    <div class="tour-highlight">
+                      <strong>Tours Highlights</strong>
+
+                      <ul>
+                        <li>Munnar Beach</li>
+                        <li>Varkala Beach</li>
+                        <li>Periyar National Park</li>
+                        <li>Lighthouse Beach</li>
+                      </ul>
+                    </div>
+
+                    <!-- PRICE -->
+                    <div class="tour-price">
+                      <del>₹ 1,30,014</del>
+                      <span class="price">₹ 1,10,784</span>
+                    </div>
+
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+        <!-- PREV BUTTON -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#groupTourCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <!-- NEXT BUTTON -->
+        <button class="carousel-control-next" type="button" data-bs-target="#groupTourCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+
+      </div>
+
+
+    </div>
+  </section>
+
+
+  <section class="why-travel-section">
+    <div class="container">
+
+      <h4 class="why-title">WHY TRAVEL WITH TRAVEL?</h4>
+
+      <div class="row g-4">
+
+        <div class="col-md-3">
+          <div class="stat-card">
+            <img src="./images/Travel1.png">
+            <div class="icon-circle">
+              <img src="./images/icon_travel01.png">
+            </div>
+            <h3>2000+</h3>
+            <p>GROUP TOURS</p>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="stat-card">
+            <img src="./images/Travel2.png">
+            <div class="icon-circle">
+              <img src="./images/icon_travel02.png">
+            </div>
+            <h3>500+</h3>
+            <p>DESTINATIONS</p>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="stat-card">
+            <img src="./images/Travel3.png">
+            <div class="icon-circle">
+              <img src="./images/icon_travel03.png">
+            </div>
+            <h3>50+</h3>
+            <p>EXPERIENCES</p>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="stat-card">
+            <img src="./images/Travel4.png">
+            <div class="icon-circle">
+              <img src="./images/icon_travel04.png">
+            </div>
+            <h3>45K+</h3>
+            <p>HAPPY CUSTOMER</p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- Group Sections end -->
+
+  <!-- ================= TRENDING DESTINATIONS ================= -->
+  <section class="top-destinations">
+
+    <div class="container">
+
+      <!-- HEADER -->
+      <div class="section-head">
+        <h3>WE PROVIDE TOP DESTINATIONS</h3><a href="#" class="view-all-btn">
+          All destinations
+          <span class="icon">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M7 17L17 7M17 7H7M17 7V17" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round"></path>
+            </svg>
+          </span>
+        </a>
+
+      </div>
+
+      <!-- DESTINATION CIRCLES -->
+      <div class="destination-list">
+
+        <div class="dest-item">
+          <img src="./images/image1.png">
+          <span class="tag">9 Tours</span>
+          <p>Europe</p>
+        </div>
+
+        <div class="dest-item">
+          <img src="./images/image2.png">
+          <span class="tag">9 Tours</span>
+          <p>Asia</p>
+        </div>
+
+        <div class="dest-item">
+          <img src="./images/image3.png">
+          <span class="tag">2 Tours</span>
+          <p>America</p>
+        </div>
+
+        <div class="dest-item">
+          <img src="./images/image4.png">
+          <span class="tag">7 Tours</span>
+          <p>Mumbai</p>
+        </div>
+
+        <div class="dest-item">
+          <img src="./images/image5.png">
+          <span class="tag">9 Tours</span>
+          <p>Malaysia</p>
+        </div>
+
+        <div class="dest-item">
+          <img src="./images/image6.png">
+          <span class="tag">9 Tours</span>
+          <p>Thailand</p>
+        </div>
+
+      </div>
+
+      <!-- SPECIAL OFFER BANNER -->
+      <div class="offer-banner">
+
+        <div class="offer-left">
+          <span>Attractions &amp; Tours</span>
+          <h2>Special offers</h2>
+          <p>Save up to <strong>25% off!</strong></p>
+        </div>
+
+        <div class="offer-img">
+          <img src="./images/bg_s2.png">
+        </div>
+
+      </div>
+
+
+    </div>
+  </section>
+  <section class="testimonial-section">
+    <div class="container">
+      <div class="testimonial-wrap">
+
+        <!-- LEFT IMAGES (STATIC) -->
+        <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000">
+
+          <div class="carousel-indicators testimonial-dots">
+            <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="2"></button>
+          </div>
+
+          <div class="carousel-inner">
+
+            <!-- SLIDE 1 -->
+            <div class="carousel-item active">
+              <div class="testimonial-text">
+                <span class="small-title">TESTIMONIALS</span>
+                <h2>Travelers Love Our Locals</h2>
+                <div class="stars">★★★★★</div>
+                <p>
+                  "Lorem Ipsum is simply dummy text of the printing and typesetting
+                  industry. Lorem Ipsum has been the industry's standard dummy text
+                  ever since the 1500s."
+                </p>
+                <h6>Priyanka Vishwakarma</h6>
+                <span class="role">Customer</span>
+              </div>
+            </div>
+
+            <!-- SLIDE 2 -->
+            <div class="carousel-item">
+              <div class="testimonial-text">
+                <span class="small-title">TESTIMONIALS</span>
+                <h2>Best Travel Experience</h2>
+                <div class="stars">★★★★★</div>
+                <p>
+                  "Amazing service and friendly support throughout the journey.
+                  Everything was well planned."
+                </p>
+                <h6>Rahul Sharma</h6>
+                <span class="role">Traveler</span>
+              </div>
+            </div>
+
+            <!-- SLIDE 3 -->
+            <div class="carousel-item">
+              <div class="testimonial-text">
+                <span class="small-title">TESTIMONIALS</span>
+                <h2>Comfort & Memories</h2>
+                <div class="stars">★★★★★</div>
+                <p>
+                  "Comfortable trips, great destinations and unforgettable
+                  experiences. Highly recommended!"
+                </p>
+                <h6>Anjali Mehta</h6>
+                <span class="role">Customer</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+
+        <!-- RIGHT CONTENT (SLIDER) -->
+        <div class="testimonial-images">
+          <img src="./images/test1.png" class="img-one">
+          <img src="./images/test2.png" class="img-two">
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <div class="footer-call-strip">
+    <div class="footer-call-inner container">
+
+
+
+      <div class="call-box">
+        <span class="call-text">
+          New to tour travels? No Problem
+        </span><span class="call-icon">
+          <!-- PHONE SVG -->
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M22 16.92V20a2 2 0 0 1-2.18 2
+               19.86 19.86 0 0 1-8.63-3.07
+               19.5 19.5 0 0 1-6-6
+               19.86 19.86 0 0 1-3.07-8.67
+               A2 2 0 0 1 4 2h3.09
+               a2 2 0 0 1 2 1.72
+               c.12.9.3 1.76.57 2.6
+               a2 2 0 0 1-.45 2.11L8.09 9.91
+               a16 16 0 0 0 6 6l1.48-1.12
+               a2 2 0 0 1 2.11-.45
+               c.84.27 1.7.45 2.6.57
+               a2 2 0 0 1 1.72 2z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            </path>
+          </svg>
+        </span>
+
+        <span class="call-number">
+          Just call us! <strong>+91 1140001000</strong>
+        </span>
+      </div>
+
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <div>
+          <p>Lorem Ipsum is simply dummy text of the printing industry.</p>
+          <ul class="contact">
+            <li>+91 90000 00000</li>
+            <li>support@gmail.com</li>
+            <li>4517 Washington Ave, Kentucky</li>
+          </ul>
+        </div>
+
+        <div>
+          <h6>Services</h6>
+          <ul>
+            <li>Tour guide</li>
+            <li>Tour booking</li>
+            <li>Hotel booking</li>
+            <li>Rental service</li>
+          </ul>
+        </div>
+
+        <div>
+          <h6>Company</h6>
+          <ul>
+            <li>Contact us</li>
+            <li>FAQs</li>
+            <li>Privacy policy</li>
+            <li>Terms & conditions</li>
+          </ul>
+        </div>
+
+        <div>
+          <h6>Connect with us</h6>
+          <div class="socials">
+            <img src="./images/facebook.png">
+            <img src="./images/youtube.png">
+            <img src="./images/instagram.png">
+          </div>
+
+          <h6 class="title-sub">Subscribe</h6>
+          <div class="newsletter">
+            <input type="email" placeholder="Enter email">
+            <button>Submit</button>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>Copyright © 2025 Travel Logo</p>
+        <p>All rights reserved | Terms & Privacy</p>
+      </div>
+    </div>
+  </footer>
+
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const toggle = document.getElementById("menuToggle");
+  const menu = document.getElementById("navMenu");
+
+  toggle.addEventListener("click", () => {
+    menu.classList.toggle("active");
+  });
+});
+</script>
+
+
+</body>
+
+</html>
